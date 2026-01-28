@@ -70,7 +70,9 @@ The design serves as a blueprint for a future relational database or analytics a
 apex-legends-team-building-system/
 
 ├── report/
-│ └── apex_legends_team_building_final_report.pdf
+
+└── apex_legends_team_building_final_report.pdf
+
 └── README.md
 
 ## Why This Project Matters
